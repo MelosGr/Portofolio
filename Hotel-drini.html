@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+  <div id="main-header">
+    <a href="homapage.html"><button>Go back</button></a>
+    <h1>Hotel Drini Website</h1>
+  </div>
+    
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/Hotel-drini-photos/Hotel-drini.png" class="active" alt="">
+          <img src="image/Hotel-drini-photos/About.png" alt="">
+          <img src="image/Hotel-drini-photos/rooms.png" alt="">
+          <img src="image/Hotel-drini-photos/Services.png" alt="">
+          <img src="image/Hotel-drini-photos/booking.png" alt="">
+          <img src="image/Hotel-drini-photos/Invoice.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>Hotel Drini</h2><br>
+        <p>Hotel Drini is a responsive hotel booking website with a clean, modern layout and easy navigation via a desktop navbar and mobile sidebar.</p><br>
+        <p>Rooms and services are showcased with images, icons, and clear descriptions, highlighting comfort and luxury.</p><br>
+        <p>Built with HTML, CSS, and JavaScript, the site features interactive elements like collapsible menus and booking buttons for a user-friendly experience.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>

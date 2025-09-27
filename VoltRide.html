@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+    <div id="main-header">
+      <a href="homapage.html"><button>Go back</button></a>
+      <h1>VoltRide Website</h1>
+    </div>
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/VoltRide/VoltRide.png" class="active" alt="">
+          <img src="image/VoltRide/About.png" alt="">
+          <img src="image/VoltRide/Services.png" alt="">
+          <img src="image/VoltRide/Packages.png" alt="">
+          <img src="image/VoltRide/Hotspots.png" alt="">
+          <img src="image/VoltRide/Timer.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>NovaMall</h2><br>
+        <p></p><br>
+        <p>This website showcases VoltRide, a service for renting electric scooters, mopeds, and bikes. It features a navigation menu linking to 
+            different sections like About Us, Services, Packages, and Hotspots, along with a “Start Ride” button.</p><br>
+        <p>The page highlights an electric bike, displaying its image and key details such as speed, battery range, passenger capacity, and rental cost.</p>
+        <p>It is responsive, with a sidebar menu for smaller screens and JavaScript handling the sidebar toggle and other interactive elements, creating a smooth user experience.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>

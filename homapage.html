@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portofolio</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <section id="home">
+    <img src="image/menu-icon.png" alt="Menu" class="menu-toggle">
+        <div class="side-bar">
+            <div class="side-bar-section2">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="main-content-section1">
+                <h1>WELCOME TO MY PORTOFOLIO</h1>
+            </div>
+            <div class="main-content-section2">
+                <h2>Frontend Developer & UI/UX Designer</h2>
+                <p>I build modern, interactive web experiences that delight users and bring ideas to life.</p>
+                <div class="home-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <h1>About Me</h1>
+        <h2>Who I Am</h2>
+        <p>
+            I'm <strong>Melos Grainca</strong>, a passionate <strong>Frontend Developer</strong> and 
+            <strong>UI/UX Designer</strong> who loves building sleek, interactive, 
+            and user-friendly web applications. My goal is to create digital 
+            experiences that not only look beautiful but also feel intuitive.
+        </p>
+
+        <h2>My Journey</h2>
+        <p>
+            Over the years, I’ve worked on personal projects and collaborations 
+            that sharpened my skills in <strong>HTML, CSS, JavaScript</strong> and 
+            design tools like <strong>Figma</strong>. I believe in continuous learning 
+            and adapting to new technologies to stay at the cutting edge of web development.
+        </p>
+
+        <div class="skills-strip">
+            HTML | CSS | JavaScript | Figma
+        </div>
+    </section>
+    <section id="projects">
+        <h1>My Projects</h1>
+
+        <div id="first-row">
+            <div class="first-div">
+                <div class="div-image1">
+                    <a href="Hotel-drini.html"><img src="image/Hotel-drini-photos/Hotel-drini.png" alt="Hotel Drini"></a>
+                </div>
+                <h2>Hotel Drini</h2>
+            </div>
+            <div class="second-div">
+                <div class="div-image1">
+                    <a href="Noteri.html"><img src="image/Noteri/Notary Appointment.png" alt="Notary Appointment"></a>
+                </div>
+                <h2>Notary Appointment</h2>
+            </div>
+        </div>
+        <div id="second-row">
+            <div class="first-div">
+                <div class="div-image1">
+                    <a href="Ballkan-table.html"><img src="image/Ballkan-table/Ballkan table.png" alt="Ballkan Table"></a>
+                </div>
+                <h2>Ballkan Table</h2>
+            </div>
+            <div class="second-div">
+                <div class="div-image1">
+                    <a href="NovaMall.html"><img src="image/NovaMall/NovaMall.png" alt="NovaMall"></a>
+                </div>
+                <h2>NovaMall</h2>
+            </div>
+        </div>
+
+        <div id="second-row">
+            <div class="first-div">
+                <div class="div-image1">
+                    <a href="Lipjan-uni.html"><img src="image/Lipjan-Uni/Lipjan-Uni.png" alt="University of Lipjan"></a>
+                </div>
+                <h2>University of Lipjan</h2>
+            </div>
+            <div class="second-div">
+                <div class="div-image1">
+                    <a href="VoltRide.html"><img src="image/VoltRide/VoltRide.png" alt="VoltRide"></a>
+                </div>
+                <h2>VoltRide</h2>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h1>Contact</h1>
+        
+        <div id="contact-info">
+            <p><i class="fa-solid fa-envelope"></i> melosgrainca13@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> +383 46 169 221</p>
+            <p><i class="fa-solid fa-location-dot"></i> Lipjan, Kosova</p>
+        </div>
+    </section>
+<script>
+    const menuBtn = document.querySelector('.menu-toggle');
+    const sidebar = document.querySelector('.side-bar');
+    const links = document.querySelectorAll('.side-bar-section2 a');
+
+    // Toggle sidebar open/close
+    menuBtn.addEventListener('click', () => {
+        sidebar.classList.add('active');
+        document.body.classList.add('sidebar-open');
+    });
+
+    // Close sidebar when clicking a link
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            sidebar.classList.remove('active');
+            document.body.classList.remove('sidebar-open');
+        });
+    });
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+    <div id="main-header">
+      <a href="homapage.html"><button>Go back</button></a>
+      <h1>Ballkan table Website</h1>
+    </div>
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/Ballkan-table/Ballkan table.png" class="active" alt="">
+          <img src="image/Ballkan-table/Menu.png" alt="">
+          <img src="image/Ballkan-table/Reservation.png" alt="">
+          <img src="image/Ballkan-table/Contact.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>Ballkan Table</h2><br>
+        <p>The Ballkan Table website is a welcoming platform for a Balkan restaurant. 
+            The homepage introduces its mission and offers clear navigation with images.</p><br>
+        <p>The menu and reservation pages focus on practicality, showcasing dishes and providing a calendar with a booking form for easy reservations.</p><br>
+        <p>The contact page shares location, phone, email, and a map with a form. A consistent footer reinforces the restaurant’s identity across all pages.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>

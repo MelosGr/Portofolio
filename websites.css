@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#main-header{
+    margin-top: 80px;
+    display: flex; 
+    width: 100%;
+    height: 100px;
+    padding-left: 50px;
+}
+
+#main-header button {
+    width: 120px;
+    height: 60px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+    background: rgb(40, 108, 110); 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+#main-header button:hover {
+    background: rgba(0, 247, 255, 0.3);
+    transform: scale(1.05);
+}
+
+
+#main-header h1 {
+    color: white;
+    text-shadow:
+        0 0 5px #00f7ff,
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff;
+    font-size: 50px;
+    margin-left: 550px;
+    margin-top: 20px;
+}
+
+#main-content {
+    width: 90%;
+    height: 90%; 
+    margin-top: 100px;
+    display: flex; 
+    background-color: #1d1d1d;
+    border-radius: 10px;
+}
+
+#main-content-part1 {
+    width: 60%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#main-content-part2 {
+    width: 40%;
+    padding: 20px;
+}
+
+#main-content-part2 h2{
+    color: white;
+    margin-top: 30px;
+    font-size: 35px;
+}
+
+#main-content-part2 p{
+    font-size: 25px;
+    font-weight: 400;
+    color: white;
+}
+
+/* Carousel */
+#carousel {
+    width: 100%;     
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+}
+
+#carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+#carousel img.active {
+    display: block;
+}
+
+.btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#prev { left: 10px; }
+#next { right: 10px; }

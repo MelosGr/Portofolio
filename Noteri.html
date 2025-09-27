@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+    <div id="main-header">
+      <a href="homapage.html"><button>Go back</button></a>
+      <h1>Notary Website</h1>
+    </div>
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/Noteri/Notary Appointment.png" class="active" alt="">
+          <img src="image/Noteri/Fushat-praktikes.png" alt="">
+          <img src="image/Noteri/Rreth-nesh-kontakti.png" alt="">
+          <img src="image/Noteri/second-page.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>Notary Appointment</h2><br>
+        <p>The Noteri website is a clean, responsive platform for a notary and legal services office. 
+          It highlights the firm’s professionalism and allows clients to book appointments easily.</p><br>
+        <p>The site showcases areas of practice like civil, business, criminal, family, and immigration law, introduces the team, and provides contact information.</p><br>
+        <p>Overall, it combines modern design and usability to serve clients effectively.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>

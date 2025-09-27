@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+    <div id="main-header">
+      <a href="homapage.html"><button>Go back</button></a>
+      <h1>NovaMall Website</h1>
+    </div>
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/NovaMall/NovaMall.png" class="active" alt="">
+          <img src="image/NovaMall/Products.png" alt="">
+          <img src="image/NovaMall/cart.png" alt="">
+          <img src="image/NovaMall/about.png" alt="">
+          <img src="image/NovaMall/contact.png" alt="">
+          <img src="image/NovaMall/footer.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>NovaMall</h2><br>
+        <p>NovaMall’s homepage is simple and easy to use, with a logo, search bar, and menu to explore products, 
+            the cart, or contact pages. The sidebar and footer make it easy to find extra info and social links.</p><br>
+        <p>The cart page shows your items clearly with pictures, prices, and quantities. You can change amounts, 
+            remove items, apply discount codes, and see your total, all in one place.</p><br>
+        <p>The About Us page tells the NovaMall story, sharing the mission, values, and why they care about customers.
+             It’s all about making shopping easy, fun, and trustworthy.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>

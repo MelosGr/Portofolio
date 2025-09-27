@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="websites.css">
+</head>
+<body>
+    <div id="main-header">
+      <a href="homapage.html"><button>Go back</button></a>
+      <h1>University of Lipjan Website</h1>
+    </div>
+
+    <div id="main-content">
+      <div id="main-content-part1">
+        <div id="carousel">
+          <img src="image/Lipjan-Uni/Lipjan-Uni.png" class="active" alt="">
+          <img src="image/Lipjan-Uni/About.png" alt="">
+          <img src="image/Lipjan-Uni/Studimet.png" alt="">
+          <img src="image/Lipjan-Uni/Deget.png" alt="">
+          <img src="image/Lipjan-Uni/kyqu.png" alt="">
+          <img src="image/Lipjan-Uni/Regjistrohu.png" alt="">
+
+          <button class="btn" id="prev">&#10094;</button>
+          <button class="btn" id="next">&#10095;</button>
+        </div>
+      </div>
+      <div id="main-content-part2">
+        <h2>University of Lipjan</h2><br>
+        <p>The University of Lipjan website informs visitors about the university and its academic offerings. It uses images, buttons, and a navigation bar to 
+            guide users to study programs, branches, news, and applications.</p><br>
+        <p>The University of Lipjan website informs visitors about the university and its academic offerings.
+             It uses images, buttons, and a navigation bar to guide users to study programs, branches, news, and applications.</p><br>
+        <p>The site also includes registration and login forms and showcases partner universities, combining information, visuals, and functionality for students.</p>
+      </div>
+    </div>
+      
+    <script>
+      const images = document.querySelectorAll('#carousel img');
+      let index = 0;
+
+      document.getElementById('next').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index + 1) % images.length;
+        images[index].classList.add('active');
+      };
+
+      document.getElementById('prev').onclick = () => {
+        images[index].classList.remove('active');
+        index = (index - 1 + images.length) % images.length;
+        images[index].classList.add('active');
+      };
+    </script>
+</body>
+</html>
